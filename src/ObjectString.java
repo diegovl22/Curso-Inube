@@ -100,10 +100,5 @@ public class ObjectString {
         System.out.println("s6 (intern de s3 -> " + s6);
         System.out.println("s6 == s1 -> " + (s6 == s1)); // false porque el contenido es diferente
 
-
-
-
-
-
     }
 }
